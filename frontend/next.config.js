@@ -7,7 +7,7 @@ const nextConfig = {
     domains: ['images.unsplash.com', 'placehold.co'],
     unoptimized: true,
   },
-  assetPrefix: process.env.GITHUB_PAGES ? '/ex-uk-store' : '',
+  assetPrefix: process.env.GITHUB_PAGES ? '/ex-uk-store/' : '',
   basePath: process.env.GITHUB_PAGES ? '/ex-uk-store' : '',
 }
 
